@@ -1,0 +1,28 @@
+{
+  "name": "playright_practicees",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sangu-svg/Playright_practicees.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Sangu-svg/Playright_practicees/issues"
+  },
+  "homepage": "https://github.com/Sangu-svg/Playright_practicees#readme",
+  "description": "Playwright automation practice project",
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "@types/node": "^25.0.10"
+  }
+}
